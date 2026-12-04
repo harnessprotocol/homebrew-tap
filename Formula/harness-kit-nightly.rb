@@ -2,9 +2,9 @@ class HarnessKitNightly < Formula
   desc "Compile and validate harness.yaml for AI coding tools (nightly)"
   homepage "https://github.com/harnessprotocol/harness-kit"
   url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/harness-kit-nightly-darwin-arm64.tar.gz"
-  sha256 "2dc483aa45aa51c2865e3c8d8196940570ed79d5b76c6b010c5cbf15144ef12e"
+  sha256 "90dd183306d5b8bb040fe0ad0892a821b1328406dd520e50a1397a96323f7f24"
   license "Apache-2.0"
-  version "20261202"
+  version "20261204"
 
   depends_on arch: :arm64
 
