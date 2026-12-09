@@ -5,9 +5,9 @@ class HarnessKit < Formula
   # Homebrew's formula DSL evaluates the class body top-to-bottom, so a `url`
   # referencing #{version} above its `version` line resolves against nil and
   # silently degrades to a malformed download URL.
-  version "0.14.0"
+  version "0.15.0"
   url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/harness-kit-v#{version}-darwin-arm64.tar.gz"
-  sha256 "f7d0ba7ffa9d56365890f6560cb718056dfa26c76020e534c1f41abfa25c0ca0"
+  sha256 "31a683b1453aa19a7a0a260b8e027ac5d189be0c7c01784a38da23e31d95c8d4"
   license "Apache-2.0"
 
   depends_on arch: :arm64
