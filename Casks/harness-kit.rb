@@ -1,6 +1,6 @@
 cask "harness-kit" do
-  version "0.15.0"
-  sha256 "636da84e7ea8a4ede2e9f5a71828de13b881074addd4570f3c28b97697b79bae"
+  version "0.16.0"
+  sha256 "0f5732f3b539bc5a1f83a8a6e250c3a2dee9e6ff852df66942328c791b3ea596"
 
   url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/HarnessKit-v#{version}-darwin-arm64.dmg"
   name "Harness Kit"
