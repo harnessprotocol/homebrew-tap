@@ -1,11 +1,15 @@
 cask "harness-kit" do
-  version "0.16.1"
-  sha256 "9bb5a650a6fbd92b807440ef56f10117f78c8f48387dd69047bc372dc45db748"
+  version "0.17.0"
+  sha256 "c46242db3ee506be688ea2f5162565450f6d7ef33aca1497d0c0e44624049475"
 
   url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/HarnessKit-v#{version}-darwin-arm64.dmg"
   name "Harness Kit"
   desc "Desktop app for managing AI coding tool configurations"
   homepage "https://github.com/harnessprotocol/harness-kit"
+
+  # Only an Apple silicon build ships today. Linux gets an AppImage and a .deb
+  # from the GitHub release instead of a cask.
+  depends_on arch: :arm64
 
   app "Harness Kit.app"
 
