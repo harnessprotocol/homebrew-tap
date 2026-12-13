@@ -1,6 +1,6 @@
 cask "harness-kit" do
-  version "0.17.0"
-  sha256 "c46242db3ee506be688ea2f5162565450f6d7ef33aca1497d0c0e44624049475"
+  version "0.18.0"
+  sha256 "42801520be6a987192456470a7ee71af5e330b8a3e0f61266deaf0d770660ea8"
 
   url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/HarnessKit-v#{version}-darwin-arm64.dmg"
   name "Harness Kit"
@@ -12,15 +12,6 @@ cask "harness-kit" do
   depends_on arch: :arm64
 
   app "Harness Kit.app"
-
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Harness Kit.app"]
-  end
-
-  caveats <<~EOS
-    This app is not notarized. The quarantine flag is cleared automatically on install.
-    If you still see a security warning, right-click the app and select Open.
-  EOS
 
   zap trash: [
     "~/Library/Application Support/com.harnesskit.desktop",
