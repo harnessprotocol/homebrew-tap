@@ -1,7 +1,7 @@
 class HarnessKitNightly < Formula
   desc "Compile and validate harness.yaml for AI coding tools (nightly)"
   homepage "https://github.com/harnessprotocol/harness-kit"
-  version "20261213"
+  version "20261215"
   license "Apache-2.0"
 
   # The nightly workflow stamps each sha256 through scripts/stamp-homebrew.sh,
@@ -9,22 +9,22 @@ class HarnessKitNightly < Formula
   on_macos do
     on_arm do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/harness-kit-nightly-darwin-arm64.tar.gz"
-      sha256 "d93a78dde2e79205a316800af3e7cf0e11753552297c073f1d77a7076c32ff1e" # darwin-arm64
+      sha256 "94fa206f7376d49d82193d413f780e4c94cd0403fe712a53b909f55de10f7386" # darwin-arm64
     end
     on_intel do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/harness-kit-nightly-darwin-x64.tar.gz"
-      sha256 "90322c85cf8d0d35a8d73fe5751f1f84e9d5a82e191d60abb0e2e6c861258639" # darwin-x64
+      sha256 "3ba44f6aed120f2311c5973060917108627cc9a3d577a8dac043232005cefccf" # darwin-x64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/harness-kit-nightly-linux-arm64.tar.gz"
-      sha256 "5b97907c0621b5eb87660451bc3ce95a168d912767e8dc29681a531e67395f57" # linux-arm64
+      sha256 "2848b81a48bb5307ae8b584c81bb3784c0a4332565cbfdaa3fafa79dcd60373f" # linux-arm64
     end
     on_intel do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/harness-kit-nightly-linux-x64.tar.gz"
-      sha256 "dee32a2c994b8e6039adcd81ff6ef0a42d0350481c1f5db8547ba9793f2438d8" # linux-x64
+      sha256 "3acf0161c2211fedca00b65862621f1f08c24c76c7ee9b845f01b2524691f3b9" # linux-x64
     end
   end
 

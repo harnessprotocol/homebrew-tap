@@ -1,6 +1,6 @@
 cask "harness-kit@nightly" do
-  version "20261213"
-  sha256 "7da2004b0a64a93eb1522c07802aafff9b47eb97cb8299d56337b1f2c9708129"
+  version "20261215"
+  sha256 "bd1d83d8ca92f1c7ab60a35247c8f6d61a1d149200a2b76ce506576db7c10d17"
 
   url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/HarnessKit-nightly-darwin-arm64.dmg"
   name "Harness Kit (Nightly)"
@@ -15,9 +15,6 @@ cask "harness-kit@nightly" do
 
   caveats <<~EOS
     This is a nightly build from main. Expect rough edges.
-    This app is not notarized. After installing, run:
-      xattr -cr "/Applications/Harness Kit.app"
-    Or right-click the app and select Open.
   EOS
 
   zap trash: [
