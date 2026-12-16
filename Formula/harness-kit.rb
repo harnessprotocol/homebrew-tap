@@ -5,7 +5,7 @@ class HarnessKit < Formula
   # Homebrew's formula DSL evaluates the class body top-to-bottom, so a `url`
   # referencing #{version} above its `version` line resolves against nil and
   # silently degrades to a malformed download URL.
-  version "0.19.0"
+  version "0.20.0"
   license "Apache-2.0"
 
   # The release workflow stamps each sha256 through scripts/stamp-homebrew.sh,
@@ -13,22 +13,22 @@ class HarnessKit < Formula
   on_macos do
     on_arm do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/harness-kit-v#{version}-darwin-arm64.tar.gz"
-      sha256 "b166995648d7b4eca39f6215307a60e6ea51eafffa080351db279c95732eb82c" # darwin-arm64
+      sha256 "d328637974e68f5ddcf0ff4994d62ffd439e4b7ea8e0085deda1183ae0f74e6d" # darwin-arm64
     end
     on_intel do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/harness-kit-v#{version}-darwin-x64.tar.gz"
-      sha256 "638967c3561fac22b483da73632e1d476ea118078c8519dd99998fe173fe6774" # darwin-x64
+      sha256 "ab836c7ae1bed99c6b89cb19153501396819c04d992d4a7f3276911c65c4e56a" # darwin-x64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/harness-kit-v#{version}-linux-arm64.tar.gz"
-      sha256 "60fbf9a865f2d1aeb5e22106a99b3fd2eb9878ebc5836f41b5ecddc3bdc3849a" # linux-arm64
+      sha256 "c9da3ab9892e0ced5684795b9d9b09c65fa36797231f6c72b818be68a50d8571" # linux-arm64
     end
     on_intel do
       url "https://github.com/harnessprotocol/harness-kit/releases/download/v#{version}/harness-kit-v#{version}-linux-x64.tar.gz"
-      sha256 "d1860b5ba6629c81b1250be9c24c308733def30a8090426d21d516d750190a17" # linux-x64
+      sha256 "8e3ecb1de9fb919c1d63d408176511318b7be876034cd3c874dcd7456f34a4c5" # linux-x64
     end
   end
 
