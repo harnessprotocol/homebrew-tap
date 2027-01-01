@@ -1,6 +1,6 @@
 cask "harness-kit@nightly" do
-  version "20261231"
-  sha256 "34d0fd4d335e143edf83864c181ea31089977e63d478cd758f3fa526dda718c7"
+  version "20270101"
+  sha256 "fc9f060ca013f406a4e18257b0a8e2cece8f8aa1c1eda4cade6d0a2c3e2f3c5c"
 
   url "https://github.com/harnessprotocol/harness-kit/releases/download/nightly/HarnessKit-nightly-darwin-arm64.dmg"
   name "Harness Kit (Nightly)"
